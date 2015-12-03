@@ -15,10 +15,10 @@
 <tr><td>pubNotes</td><td>Public comments to be associated with this inventory.</td><td>String</td><td><code>null</code></td></tr>
 <tr><td>privNotes</td><td>Private comments to be associated with this inventory.</td><td>String</td><td><code>null</code></td></tr>
 <tr><td>authors*</td><td>List of authors of this inventory. <em>The first author will be marked as the main author</em>.</td><td>Array of String</td><td></td></tr>
-<tr><td>taxa*</td><td>List of <i>taxa</i> observed in this inventory. See <code>taxon</code> document.</td><td>Array of Taxon</td><td></td></tr>
+<tr><td>taxa*</td><td>List of <i>taxa</i> observed in this inventory. See <code>taxon observation</code>.</td><td>Array of <code>Taxon observation</code></td><td></td></tr>
 </tbody>
 </table>
-## Taxon
+## Taxon observation
 #### Fields
 <table>
 <thead><tr><th>Field</th><th>Description</th><th>Data type</th><th>Default value</th></tr></thead>
