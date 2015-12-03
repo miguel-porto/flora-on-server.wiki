@@ -49,7 +49,7 @@
          {"taxon":"lavandula stoechas luisieri", "phenoState":"vegetative", "nativeStatus":"wild"},
          {"taxon":"teucrium fruticans", "nativeStatus":"naturalized"},
          {"taxon":"ulex eriocladus", "comment":"Dominant in this site"},
-         {"taxon":"hypochaeris glabra", "phenoState":"dispersing", "confidence":"uncertain"},
+         {"taxon":"hypochaeris glabra", "phenoState":"dispersion", "confidence":"uncertain"},
          {"taxon":"Leontodon"},
          {"taxon":"Anemone palmata [white flower]", "phenoState":"flower"}
      ]
