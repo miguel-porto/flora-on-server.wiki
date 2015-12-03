@@ -1,4 +1,24 @@
-### Example of a JSON document for uploading a species list
+### Species list
+#### Fields
+<table>
+<thead><tr><th>Field</th><th>Description</th><th>Default value</th></tr></thead>
+<tbody>
+<tr><td>latitude*</td><td>Decimal latitude of the inventory. May be exact or approximate (see precision)</td><td></td></tr>
+<tr><td>longitude*</td><td>Decimal longitude of the inventory. May be exact or approximate (see precision)</td><td></td></tr>
+<tr><td>precision*</td><td>Precision of the coordinates in meters, i.e. approximate radius of a circle where the point is located</td><td></td></tr>
+<tr><td>year</td><td>Year of the inventory.</td><td><code>null</code></td></tr>
+<tr><td>month</td><td>Month of the inventory.</td><td><code>null</code></td></tr>
+<tr><td>day</td><td>Day of the inventory.</td><td><code>null</code></td></tr>
+<tr><td>complete</td><td>Is this a complete inventory? If <code>true</code>, species not listed are treated as absences.</td><td><code>false</code></td></tr>
+<tr><td>area</td><td>Area, in square meters, that was sampled, in case this was a complete inventory.</td><td><code>null</code></td></tr>
+<tr><td>habitat</td><td>Textual description of the habitat.</td><td><code>null</code></td></tr>
+<tr><td>pubNotes</td><td>Public comments to be associated with this inventory.</td><td><code>null</code></td></tr>
+<tr><td>privNotes</td><td>Private comments to be associated with this inventory.</td><td><code>null</code></td></tr>
+<tr><td>authors*</td><td>List of authors of this inventory. <em>The first author will be marked as the main author</em></td><td></td></tr>
+<tr><td>taxa*</td><td>List of <i>taxa</i> observed in this inventory. See <code>taxon</code> document.</td><td></td></tr>
+</tbody>
+</table>
+#### Example of a JSON document
 ```
 {
     "latitude":38.452,
@@ -15,7 +35,7 @@
     "taxa":[
          {"taxon":"cistus ladanifer", "phenoState":"flower", "nativeStatus":"wild"},
          {"taxon":"lavandula stoechas luisieri", "phenoState":"vegetative", "nativeStatus":"wild"},
-         {"taxon":"teucrium fruticans", "nativeStatus":"introduced"},
+         {"taxon":"teucrium fruticans", "nativeStatus":"naturalized"},
          {"taxon":"ulex eriocladus", "comment":"Dominant in this site"},
          {"taxon":"hypochaeris glabra", "phenoState":"dispersing", "confidence":"uncertain"},
          {"taxon":"Leontodon"},
@@ -23,3 +43,15 @@
      ]
 }
 ```
+### Taxon
+#### Fields
+<table>
+<thead><tr><th>Field</th><th>Description</th><th>Data type</th><th>Default value</th></tr></thead>
+<tbody>
+<tr><td>taxon*</td><td>Canonical name of the taxon. Can be of any rank.</td><td>String</td><td></td></tr>
+<tr><td>phenoState</td><td>Phenological state of the observed individuals.</td><td>String. One of <code>unknown</code> <code>flower</code> <code>vegetative</code> <code>dispersion</code> <code>flower_dispersion</code></td><td><code>unknown</code></td></tr>
+<tr><td>nativeStatus</td><td>Status of these individuals.</td><td>String. One of <code>wild</code> <code>naturalized</code></td><td><code>wild</code></td></tr>
+<tr><td>confidence</td><td>Confidence of the identification.</td><td>String. One of <code>certain</code> <code>uncertain</code></td><td><code>certain</code></td></tr>
+<tr><td>comment</td><td>Comment to be associated with this taxon in the inventory.</td><td>String</td><td><code>null</code></td></tr>
+</tbody>
+</table>
