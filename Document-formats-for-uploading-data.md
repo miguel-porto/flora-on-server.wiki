@@ -9,7 +9,7 @@
 <tr><td>year</td><td>Year of the inventory.</td><td>Integer</td><td><code>null</code></td></tr>
 <tr><td>month</td><td>Month of the inventory.</td><td>Integer</td><td><code>null</code></td></tr>
 <tr><td>day</td><td>Day of the inventory.</td><td>Integer</td><td><code>null</code></td></tr>
-<tr><td>complete</td><td>Is this a complete inventory? If <code>true</code>, species not listed are treated as absences.</td><td>Boolean</td><td><code>false</code></td></tr>
+<tr><td>complete</td><td>Is this a complete inventory? If <code>true</code>, it is assumed that species not listed were not detected despite the effort, i.e. they may be seen as absences.</td><td>Boolean</td><td><code>false</code></td></tr>
 <tr><td>area</td><td>Area, in square meters, that was sampled, in case this was a complete inventory.</td><td>Integer</td><td><code>null</code></td></tr>
 <tr><td>habitat</td><td>Textual description of the habitat.</td><td>String</td><td><code>null</code></td></tr>
 <tr><td>pubNotes</td><td>Public comments to be associated with this inventory.</td><td>String</td><td><code>null</code></td></tr>
