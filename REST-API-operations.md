@@ -1,9 +1,11 @@
 # The Flora-On API
 
 <table>
-<thead><tr><th>Base URL</th><th>Path</th><th>Response</th><th>Description</th><th>Parameters</th></tr></thead>
+<thead><tr><th>Resource URL</th><th>Response</th><th>Description</th><th>Parameters</th></tr></thead>
 <tbody>
-<tr><td>/query</td><td></td><td>HTML table or a SimpleTaxonResult JSON</td><td>Execute a free query to be interpreted. This currently covers taxonomy, morpholgy and geography facets.</td><td><code>q</code>, <code>fmt</code>
+<tr><td>/query</td><td>HTML table or a SimpleTaxonResult JSON</td><td>Execute a free query to be interpreted. This currently covers taxonomy, morphology and geography facets.</td><td><code>q</code>, <code>fmt</code>
+</td></tr>
+<tr><td>/lists/checklist</td><td>HTML table or a ChecklistEntry JSON</td><td>Returns the list of all accepted names, i.e. all leaf taxon nodes that are <code>current</code>.</td><td><code>fmt</code>
 </td></tr>
 </tbody>
 </table>
