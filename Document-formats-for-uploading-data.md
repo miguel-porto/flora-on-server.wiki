@@ -1,4 +1,17 @@
+## Base taxonomy
+Taxonomy is uploaded from a tab-separated CSV table with as many columns as needed. First line is the header. The first N columns must be the taxonomic ranks in hierarchical order from left to right. Data in the columns `species` and inferior ranks should contain the epithets only. Name authorities are appended in from of the name inside curly braces.
+
+Example table:
+<table>
+<thead><tr><th>order</th><th>family</th><th>genus</th><th>species</th><th>subspecies</th><th>form</th></tr></thead>
+<tbody>
+<tr><td>Alismatales</td><td>Alismataceae</td><td>Baldellia</td><td>repens {(Lam.) Ooststr. ex Lawalr}</td><td>baetica {Talavera & Casimiro-Soriguer}</td><td></td></tr>
+<tr><td>Alismatales</td><td>Valerianaceae</td><td>Valerianella</td><td>coronata {(L.) DC.}</td><td></td><td>pumila {(L.) Devesa, J.López & R.Gonzalo}</td></tr>
+</tbody>
+</table>
+
 ## Species list
+Species lists are uploaded in JSON format.
 #### Fields
 <table>
 <thead><tr><th>Field</th><th>Description</th><th>Data type</th><th>Default value</th></tr></thead>
