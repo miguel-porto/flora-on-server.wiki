@@ -54,7 +54,8 @@ Species lists are uploaded in JSON format.
     "day":null,
     "complete":true,
     "area":16,
-    "pubNotes":"Dry scrubland in acidic soil",
+    "habitat":"Dry scrubland in acidic soil",
+    "pubNotes":"Very close to the main road, disturbed",
     "privNotes":"something private",
     "authors":["Someone Else","Another One"],
     "taxa":[
