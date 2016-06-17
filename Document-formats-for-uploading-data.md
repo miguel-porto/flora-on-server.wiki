@@ -41,6 +41,10 @@ Species lists are uploaded in JSON format.
 <tr><td>nativeStatus</td><td>Status of these individuals.</td><td>String. One of <code>wild</code> <code>naturalized</code></td><td><code>wild</code></td></tr>
 <tr><td>confidence</td><td>Confidence of the identification.</td><td>String. One of <code>certain</code> <code>uncertain</code></td><td><code>certain</code></td></tr>
 <tr><td>comment</td><td>Comment to be associated with this taxon in the inventory.</td><td>String</td><td><code>null</code></td></tr>
+<tr><td>abundance</td><td>Estimation of the abundance of the taxon, either textual or numeric.</td><td>String</td><td><code>null</code></td></tr>
+<tr><td>abundanceType</td><td>Units in which the <code>abundance</code> field is.</td><td>String. One of <code>textual</code> <code>count</code> <code>percentArea</code> <code>area</code></td><td><code>null</code></td></tr>
+</tbody>
+</tbody>
 </tbody>
 </table>
 #### Example of a JSON document
@@ -61,11 +65,11 @@ Species lists are uploaded in JSON format.
     "taxa":[
          {"taxon":"cistus ladanifer", "phenoState":"flower", "nativeStatus":"wild"},
          {"taxon":"lavandula stoechas luisieri", "phenoState":"vegetative", "nativeStatus":"wild"},
-         {"taxon":"teucrium fruticans", "nativeStatus":"naturalized"},
-         {"taxon":"ulex eriocladus", "comment":"Dominant in this site"},
+         {"taxon":"teucrium fruticans", "nativeStatus":"naturalized", "abundance":"25", "abundanceType":"percentArea"},
+         {"taxon":"ulex eriocladus", "abundance":"Dominant in this site", "abundanceType":"textual"},
          {"taxon":"hypochaeris glabra", "phenoState":"dispersion", "confidence":"uncertain"},
          {"taxon":"Leontodon"},
-         {"taxon":"Anemone palmata [white flower]", "phenoState":"flower"}
+         {"taxon":"Anemone palmata [white flower]", "phenoState":"flower", "abundance":"2", "abundanceType":"count"}
      ]
 }
 ```
