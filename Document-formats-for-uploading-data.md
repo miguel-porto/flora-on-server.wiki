@@ -69,7 +69,8 @@ Species lists are uploaded in JSON format.
          {"taxon":"ulex eriocladus", "abundance":"Dominant in this site", "abundanceType":"textual"},
          {"taxon":"hypochaeris glabra", "phenoState":"dispersion", "confidence":"uncertain"},
          {"taxon":"Leontodon"},
-         {"taxon":"Anemone palmata [white flower]", "phenoState":"flower", "abundance":"2", "abundanceType":"count"}
+         {"taxon":"Anemone palmata [white flower]", "phenoState":"flower", "abundance":"2", "abundanceType":"count"},
+         {"taxon":"Brassicaceae", "comment":"yellow flowers, glabrous fruit"}
      ]
 }
 ```
