@@ -38,3 +38,12 @@ The following fields characterize a relationship of a taxon with a territory. Th
 | ARCHAEOAGRIOPHYTE | Introduced before 1500 and living in natural or semi-natural communities. |
 | NEOEPECOPHYTE | Introduced after 1500 and living exclusively in ruderal communities. |
 | NEOAGRIOPHYTE | Introduced after 1500 and living in natural or semi-natural communities. |
+
+## Naturalization Degree
+| IntroducedStatus | Definition |
+|------------------|------------|
+| CASUAL | |
+| NATURALIZED_OCCASIONAL | |
+| NATURALIZED_DANGEROUS | |
+| INVASIVE | |
+| TRANSFORMER | |
