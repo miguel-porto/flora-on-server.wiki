@@ -47,3 +47,13 @@ The following fields characterize a relationship of a taxon with a territory. Th
 | NATURALIZED_DANGEROUS | |
 | INVASIVE | |
 | TRANSFORMER | |
+
+## Abundance Level
+| AbundanceLevel | Definition |
+|----------------|------------|
+| VERY_COMMON | |
+| COMMON | |
+| OCCASIONAL | |
+| RARE | |
+| VERY_RARE | |
+
