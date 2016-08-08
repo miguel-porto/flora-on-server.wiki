@@ -1,5 +1,5 @@
 # The Flora-On API
-
+This is experimental!
 <table>
 <thead><tr><th>Resource URL</th><th>Response</th><th>Description</th><th>Parameters</th></tr></thead>
 <tbody>
@@ -9,3 +9,17 @@
 </td></tr>
 </tbody>
 </table>
+
+## /update/
+- delete
+- deleteleaf
+- setsynonym
+- detachsynonym
+- add
+    - link
+    - inferiortaxent
+    - territory
+    - taxent
+- update
+    - taxent
+    - territory
