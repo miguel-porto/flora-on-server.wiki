@@ -1,6 +1,6 @@
 The following fields characterize a relationship of a taxon with a territory. The same taxon can have distinct Status in different territories, no matter if they are countries or regions within a country.
 
-# Native Status
+## Native Status
 | NativeStatus | Definition |
 |--------------|------------|
 | NATIVE | Taxon is native |
@@ -14,5 +14,15 @@ The following fields characterize a relationship of a taxon with a territory. Th
 | EXOTIC_REINTRODUCED | Taxon was once native, but all the native populations have gone extinct. Current extant populations are the result of introduction from populations of exotic origin. |
 | NEAR_ENDEMIC | Taxon is native and quasi-endemic (say, more than 80% of its native populations in this territory) |
 
-# Occurrence Status
+## Occurrence Status
+| OccurrenceStatus | Definition |
+|------------------|------------|
+| PRESENT | Taxon is currently present |
+| DOUBT_OVER_PRESENCE | There is doubt over the presence of this taxon due to geographic issues (NOTE: doubt because of taxonomic issues is treated in another field). |
+| POSSIBLE_OCCURRENCE | Taxon might occur in the territory given its distribution and habitat elsewhere, but there is *no* evidence *at all* of its occurrence. |
+| ASSUMED_PRESENT | Taxon has not been observed recently but there are past unequivocal evidences of its occurrence and there are no reasons to suppose that it might have gone extinct. |
+| POSSIBLY_EXTINCT | Taxon is possibly extinct: there are no recent observations, and, according to expert's opinion, it is somewhat likely that it might be extinct. |
+| EXTINCT | Taxon is extinct: there are no recent observations, and it is very unlikely that it might still exist, according to expert's opinion. |
+| ABSENT_BUT_REPORTED_IN_ERROR | Taxon is absent, but it has been erroneously reported earlier (e.g. because of mis-identifications) |
+
 # 
