@@ -11,15 +11,15 @@ This is experimental!
 </table>
 
 ## /update/
-- delete
-- deleteleaf
-- setsynonym
-- detachsynonym
+- delete `id`
+- deleteleaf `id`
+- setsynonym `from` `to`
+- detachsynonym `from` `to`
 - add
-    - link
-    - inferiortaxent
-    - territory
-    - taxent
+    - link `from` `to` `type`
+    - inferiortaxent `parent` `name` `author` `rank` `sensu` `annot` `current`
+    - territory `name` `shortName` `rank` `annot`
+    - taxent `name` `author` `rank`
 - update
-    - taxent
-    - territory
+    - taxent `id` `name` `author` `rank` `sensu` `annotation` `current` `worldDistributionCompleteness` `oldId` `replace`
+    - territory `id` `name` `shortName` `type` `theme` `checklist`
