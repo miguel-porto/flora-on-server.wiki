@@ -25,4 +25,16 @@ The following fields characterize a relationship of a taxon with a territory. Th
 | EXTINCT | Taxon is extinct: there are no recent observations, and it is very unlikely that it might still exist, according to expert's opinion. |
 | ABSENT_BUT_REPORTED_IN_ERROR | Taxon is absent, but it has been erroneously reported earlier (e.g. because of mis-identifications) |
 
-# 
+## Introduced Status
+| IntroducedStatus | Definition |
+|------------------|------------|
+| APOPHYTE | Native but dispersed by humans, thus having at present a distribution larger than the natural. |
+| ARCHAEOPHYTE | |
+| NEOPHYTE | |
+| DIAPHYTE | Casual, adventitious, nearly not established in nature yet. |
+| ARCHAEOAPOPHYTE | Native but dispersed by humans before 1500. |
+| NEOAPOPHYTE | Native but dispersed by humans after 1500 |
+| ARCHAEOEPECOPHYTE | Introduced before 1500 and living exclusively in ruderal communities. |
+| ARCHAEOAGRIOPHYTE | Introduced before 1500 and living in natural or semi-natural communities. |
+| NEOEPECOPHYTE | Introduced after 1500 and living exclusively in ruderal communities. |
+| NEOAGRIOPHYTE | Introduced after 1500 and living in natural or semi-natural communities. |
