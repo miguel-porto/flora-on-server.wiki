@@ -13,7 +13,7 @@ Represents a "taxonomic" entity.
 |sensu|`String`||
 |current|`Boolean`||
 |name|`String`||
-|worldDistributionCompleteness|`WorldNativeDistributionCompleteness`||
+|worldDistributionCompleteness|[`WorldNativeDistributionCompleteness`](https://github.com/miguel-porto/flora-on-server/blob/016d769249341a23f31242ab9d9e69847aab8ae7/webadmin/src/main/java/pt/floraon/driver/Constants.java#L192)||
 |territoriesWithCompleteDistribution|Array of `String`||
 
 ### Territory
