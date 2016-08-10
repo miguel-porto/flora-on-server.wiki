@@ -3,6 +3,7 @@ All data is stored in a graph. This page describes the existing types of nodes (
 ## Entities (nodes)
 ### TaxEnt
 Represents a "taxonomic" entity.
+
 | Field | Type | Description |
 |-------|------|-------------|
 |name|`String`||
