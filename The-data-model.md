@@ -27,6 +27,17 @@ Represents a geographical area.
 ### SYNONYM
 ### HYBRID_OF
 ### EXISTS_IN
+Describes the relationship between a TaxEnt and a Territory.
+
+| Field | Type | Description |
+|-------|------|-------------|
+|nativeStatus|[`NativeStatus`](https://github.com/miguel-porto/flora-on-server/wiki/Describing-a-relationship-between-a-taxon-and-a-territory#native-status)|
+|occurrenceStatus|[`OccurrenceStatus`](https://github.com/miguel-porto/flora-on-server/wiki/Describing-a-relationship-between-a-taxon-and-a-territory#occurrence-status)|
+|introducedStatus|[`IntroducedStatus`](https://github.com/miguel-porto/flora-on-server/wiki/Describing-a-relationship-between-a-taxon-and-a-territory#introduced-status)|
+|naturalizationDegree|[`NaturalizationDegree`](https://github.com/miguel-porto/flora-on-server/wiki/Describing-a-relationship-between-a-taxon-and-a-territory#naturalization-degree)|
+|abundanceLevel|[`AbundanceLevel`](https://github.com/miguel-porto/flora-on-server/wiki/Describing-a-relationship-between-a-taxon-and-a-territory#abundance-level)|
+|uncertainOccurrenceStatus|`Boolean`|If true, the identity of the taxon in this territory is uncertain, but, shall the identification be correct, then it occurs with the reported Status.|
+
 ### BELONGS_TO
 ### HAS_QUALITY
 ### ATTRIBUTE_OF
