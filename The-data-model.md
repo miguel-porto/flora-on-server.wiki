@@ -13,7 +13,7 @@ Represents a "taxonomic" entity.
 |sensu|`String`||
 |current|`Boolean`||
 |name|`String`||
-|worldDistributionCompleteness|[`WorldNativeDistributionCompleteness`](https://github.com/miguel-porto/flora-on-server/blob/016d769249341a23f31242ab9d9e69847aab8ae7/webadmin/src/main/java/pt/floraon/driver/Constants.java#L192)|Whether or not the world **native** distribution is complete, regardless of incompleteness in the exotic distribution.|
+|worldDistributionCompleteness|[`WorldNative...`](https://github.com/miguel-porto/flora-on-server/blob/016d769249341a23f31242ab9d9e69847aab8ae7/webadmin/src/main/java/pt/floraon/driver/Constants.java#L192)|Whether or not the world **native** distribution is complete, regardless of incompleteness in the exotic distribution.|
 |territoriesWithCompleteDistribution|Array of `String`|The IDs of the largest territories for which the distribution of the taxon is complete (**both** native and exotic)|
 
 ### Territory
