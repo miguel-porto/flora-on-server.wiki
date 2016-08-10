@@ -1,8 +1,11 @@
-# The data model
-All data is stored in a graph. This page describes the existing types of nodes (vertexes) and the types of relationships.
-## Entities (nodes)
-### TaxEnt
-Represents a "taxonomic" entity.
+*This page is under construction!*
+
+All data in Flora-On is stored in a graph: taxonomy, distribution and native status, occurrences, morphology, images, etc.
+
+This page describes the existing types of nodes (vertexes) and the types of relationships used to model all types of data.
+# Entities (nodes)
+## TaxEnt
+Represents a "taxonomic" entity. These entities are not names: they represent the biological entity, i.e., groups of populations that are deemed to belong to the same biological entity. See a detailed explanation [here](https://github.com/miguel-porto/flora-on-server/tree/016d769249341a23f31242ab9d9e69847aab8ae7#the-new-taxonomic-concept-in-flora-on).
 
 | Field | Type | Description |
 |-------|------|-------------|
@@ -16,17 +19,17 @@ Represents a "taxonomic" entity.
 |worldDistribution Completeness|[`WorldNative...`](https://github.com/miguel-porto/flora-on-server/blob/016d769249341a23f31242ab9d9e69847aab8ae7/webadmin/src/main/java/pt/floraon/driver/Constants.java#L192)|Whether or not the world **native** distribution is complete, regardless of incompleteness in the exotic distribution.|
 |territoriesWith CompleteDistribution|Array of `String`|The IDs of the largest territories for which the distribution of the taxon is complete (**both** native and exotic)|
 
-### Territory
+## Territory
 Represents a geographical area.
-### SpeciesList
-### Character
-### Attribute
-### Author
-## Relationships
-### PART_OF
-### SYNONYM
-### HYBRID_OF
-### EXISTS_IN
+## SpeciesList
+## Character
+## Attribute
+## Author
+# Relationships
+## PART_OF
+## SYNONYM
+## HYBRID_OF
+## EXISTS_IN
 Describes the relationship between a [`TaxEnt`](#taxent) and a [`Territory`](#territory).
 
 | Field | Type | Description |
@@ -38,6 +41,6 @@ Describes the relationship between a [`TaxEnt`](#taxent) and a [`Territory`](#te
 |abundanceLevel|[`AbundanceLevel`](https://github.com/miguel-porto/flora-on-server/wiki/Describing-a-relationship-between-a-taxon-and-a-territory#abundance-level)|
 |uncertainOccurrenceStatus|`Boolean`|If true, the identity of the taxon in this territory is uncertain, but, shall the identification be correct, then it occurs with the reported Status.|
 
-### BELONGS_TO
-### HAS_QUALITY
-### ATTRIBUTE_OF
+## BELONGS_TO
+## HAS_QUALITY
+## ATTRIBUTE_OF
