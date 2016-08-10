@@ -8,7 +8,7 @@ Represents a "taxonomic" entity.
 |-------|------|-------------|
 |name|`String`||
 |author|`String`||
-|rank|`TaxonRanks`||
+|rank|[`TaxonRanks`](https://github.com/miguel-porto/flora-on-server/blob/016d769249341a23f31242ab9d9e69847aab8ae7/webadmin/src/main/java/pt/floraon/driver/Constants.java#L45)||
 |annotation|`String`||
 |sensu|`String`||
 |current|`Boolean`||
