@@ -1,6 +1,8 @@
 # The data model
-## Entities
+All data is stored in a graph. This page describes the existing types of nodes (vertexes) and the types of relationships.
+## Entities (nodes)
 ### TaxEnt
+Represents a "taxonomic" entity.
 | Field | Type | Description |
 |-------|------|-------------|
 |name|`String`||
@@ -14,6 +16,7 @@
 |territoriesWithCompleteDistribution|Array of `String`||
 
 ### Territory
+Represents a geographical area.
 ### SpeciesList
 ### Character
 ### Attribute
