@@ -27,7 +27,7 @@ Represents a geographical area.
 ### SYNONYM
 ### HYBRID_OF
 ### EXISTS_IN
-Describes the relationship between a TaxEnt and a Territory.
+Describes the relationship between a [`TaxEnt`](#taxent) and a [`Territory`](#territory).
 
 | Field | Type | Description |
 |-------|------|-------------|
