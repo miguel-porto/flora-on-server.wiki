@@ -1,4 +1,4 @@
-*This page is under construction!*
+*This page, as well as the data model itself, are under construction!*
 
 All data in Flora-On is stored in a graph: taxonomy, distribution and native status, occurrences, morphology, images, etc.
 
