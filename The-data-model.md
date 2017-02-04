@@ -24,31 +24,40 @@ Represents a geographical area.
 ## SpeciesList
 Represents an inventory of taxa at a given location. If the data pertains to occasional observations, the fields relating to the inventory are left blank.
 
-| Field         | Type      | Description                                                     |DWC direct<br/>equivalent|
-|---------------|-----------|-----------------------------------------------------------------|---------------------|
-|latitude       |`Float`    |Decimal latitude of the inventory. May be exact or approximate (see precision).|[decimal<br/>Latitude](http://rs.tdwg.org/dwc/terms/#decimalLatitude)|
-|longitude      |`Float`    |Decimal longitude of the inventory. May be exact or approximate (see precision).|[decimal<br/>Longitude](http://rs.tdwg.org/dwc/terms/#decimalLongitude)|
-|SRS            |`String`   |EPSG code of the Spatial Reference System. Defaults to EPSG:4326 (geographic coordinates in WGS 84)|[geodeticDatum](http://rs.tdwg.org/dwc/terms/#geodeticDatum)*|
-|elevation      |`Float`    |Mean elevation, in meters.|[verbatimElevation](http://rs.tdwg.org/dwc/terms/#verbatimElevation)*|
-|geometry       |`String`   |The geometry representing this inventory, in [Well-Known Text format](https://en.wikipedia.org/wiki/Well-known_text). May contain geometries of types `POINT`, `LINESTRING`, `POLYGON`|[footprintWKT](http://rs.tdwg.org/dwc/terms/#footprintWKT)|
-|precision      |`Integer`  |Precision of the coordinates in meters, i.e. approximate radius of a circle where the point is located.|[coordinate<br/>Uncertainty<br/>InMeters](http://rs.tdwg.org/dwc/terms/#coordinateUncertaintyInMeters)|
-|gridPrecision  |`Integer`  |If this field is provided, the coordinate is generalized to the (UTM) square that contains it, in which case this field is the size of the grid considered. This field is ignored if the CRS is not projected.||
-|year           |`Integer`  |Year of the inventory.|[year](http://rs.tdwg.org/dwc/terms/#year)|
-|month          |`Integer`  |Month of the inventory.|[month](http://rs.tdwg.org/dwc/terms/#month)|
-|day            |`Integer`  |Day of the inventory.|[day](http://rs.tdwg.org/dwc/terms/#day)|
-|complete       |`boolean`  |Did the observer record all taxa he was able to detect in the sampled area? `true` implies that the area of the inventory or a polygon geometry must be given.||
-|area           |`Float`    |Area, in square meters, that was sampled, in case this was a complete inventory.||
-|habitat        |`String`   |Textual description of the habitat. It may be free text, or text from previously standardized categories.||
-|pubNotes       |`String`   |Public comments to be associated with this inventory.||
-|privNotes      |`String`   |Private comments to be associated with this inventory.||
+| Field         | Type            | Description                                                     |DWC direct<br/>equivalent|
+|---------------|-----------------|-----------------------------------------------------------------|-------------------------|
+|latitude       |`Float`          |Decimal latitude of the inventory. May be exact or approximate (see precision).|[decimal<br/>Latitude](http://rs.tdwg.org/dwc/terms/#decimalLatitude)|
+|longitude      |`Float`          |Decimal longitude of the inventory. May be exact or approximate (see precision).|[decimal<br/>Longitude](http://rs.tdwg.org/dwc/terms/#decimalLongitude)|
+|SRS            |`String`         |EPSG code of the Spatial Reference System. Defaults to EPSG:4326 (geographic coordinates in WGS 84)|[geodeticDatum](http://rs.tdwg.org/dwc/terms/#geodeticDatum)*|
+|elevation      |`Float`          |Mean elevation, in meters.|[verbatim<br/>Elevation](http://rs.tdwg.org/dwc/terms/#verbatimElevation)*|
+|geometry       |`String`         |The geometry representing this inventory, in [Well-Known Text format](https://en.wikipedia.org/wiki/Well-known_text). May contain geometries of types `POINT`, `LINESTRING`, `POLYGON`|[footprintWKT](http://rs.tdwg.org/dwc/terms/#footprintWKT)|
+|precision      |`Integer`        |Precision of the coordinates in meters, i.e. approximate radius of a circle where the point is located.|[coordinate<br/>Uncertainty<br/>InMeters](http://rs.tdwg.org/dwc/terms/#coordinateUncertaintyInMeters)|
+|gridPrecision  |`Integer`        |If this field is provided, the coordinate is generalized to the (UTM) square that contains it, in which case this field is the size of the grid considered. This field is ignored if the CRS is not projected.||
+|year           |`Integer`        |Year of the inventory.|[year](http://rs.tdwg.org/dwc/terms/#year)|
+|month          |`Integer`        |Month of the inventory.|[month](http://rs.tdwg.org/dwc/terms/#month)|
+|day            |`Integer`        |Day of the inventory.|[day](http://rs.tdwg.org/dwc/terms/#day)|
+|complete       |`boolean`        |Did the observer record all taxa he was able to detect in the sampled area? `true` implies that the area of the inventory or a polygon geometry must be given.||
+|habitat        |`String`         |Textual description of the habitat. It may be free text, or text from previously standardized categories.||
+|pubNotes       |`String`         |Public comments to be associated with this inventory.||
+|privNotes      |`String`         |Private comments to be associated with this inventory.||
 |tags           |Array of `String`|List of custom tags to associate with the inventory, for filtering and organization purposes||
-|observers      |Array of `String`|List of observers/authors of this inventory. *The first author will be marked as the main author*.||
+|observers      |Array of `String`|List of observers/authors of this inventory. *The first author will be marked as the main author*.|[recordedBy](http://rs.tdwg.org/dwc/terms/#recordedBy)|
 |colectors      |Array of `String`|List of collectors, in case this is a record form herbarium specimen.||
 |dets           |Array of `String`|List of determiners, in case this is a record form herbarium specimen.||
-|locality       |`String`   |The most accurate description of the location of this inventory.||
-|municipality   |`String`   |Administrative division.||
-|province       |`String`   |Administrative division.||
-|county         |`String`   |Administrative division.||
+|verbLocality   |`String`         |The original textual description of the location of this inventory.|[verbatim<br/>Locality](http://rs.tdwg.org/dwc/terms/#verbatimLocality)|
+|locality       |`String`         |The nearest toponym to the location of this inventory.|[locality](http://rs.tdwg.org/dwc/terms/#locality)*|
+|municipality   |`String`         |Administrative division.|[municipality](http://rs.tdwg.org/dwc/terms/#municipality)|
+|province       |`String`         |Administrative division.|[stateProvince](http://rs.tdwg.org/dwc/terms/#stateProvince)|
+|county         |`String`         |Administrative division.|[county](http://rs.tdwg.org/dwc/terms/#county)|
+|code           |`String`         |User-supplied ID of this inventory. Does not need to be unique. Unique IDs are internal to the database.||
+|threats        |`String`         |Textual description of threats observed in this location.||
+|maintainer     |`String`         |The name of the person who was/is responsible for inserting/processing/georreferencing this inventory/record.||
+|area           |`Float`          |Area that was sampled, in square meters, in case this was a complete inventory.||
+|totalCover     |`Float`          |||
+|aspect         |`String`         |Orientation, either in degrees or as textual acronym.||
+|slope          |`Integer`        |Estimated slope, in percentage.||
+|meanHeight     |`Float`          |||
+|geology        |`String`         |Geology/lithology.||
 
 ## Character
 ## Attribute
