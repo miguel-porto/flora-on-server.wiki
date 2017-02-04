@@ -24,14 +24,14 @@ Represents a geographical area.
 ## SpeciesList
 Represents an inventory of taxa at a given location. If the data pertains to occasional observations, the fields relating to the inventory are left blank.
 
-| Field         | Type      | Description                                                     |DWC direct equivalent|
+| Field         | Type      | Description                                                     |DWC direct<br/>equivalent|
 |---------------|-----------|-----------------------------------------------------------------|---------------------|
-|latitude       |`Float`    |Decimal latitude of the inventory. May be exact or approximate (see precision).|[decimalLatitude](http://rs.tdwg.org/dwc/terms/#decimalLatitude)|
-|longitude      |`Float`    |Decimal longitude of the inventory. May be exact or approximate (see precision).|[decimalLongitude](http://rs.tdwg.org/dwc/terms/#decimalLongitude)|
+|latitude       |`Float`    |Decimal latitude of the inventory. May be exact or approximate (see precision).|[decimal<br/>Latitude](http://rs.tdwg.org/dwc/terms/#decimalLatitude)|
+|longitude      |`Float`    |Decimal longitude of the inventory. May be exact or approximate (see precision).|[decimal<br/>Longitude](http://rs.tdwg.org/dwc/terms/#decimalLongitude)|
 |SRS            |`String`   |EPSG code of the Spatial Reference System. Defaults to EPSG:4326 (geographic coordinates in WGS 84)|[geodeticDatum](http://rs.tdwg.org/dwc/terms/#geodeticDatum)*|
 |elevation      |`Float`    |Mean elevation, in meters.|[verbatimElevation](http://rs.tdwg.org/dwc/terms/#verbatimElevation)*|
 |geometry       |`String`   |The geometry representing this inventory, in [Well-Known Text format](https://en.wikipedia.org/wiki/Well-known_text). May contain geometries of types `POINT`, `LINESTRING`, `POLYGON`|[footprintWKT](http://rs.tdwg.org/dwc/terms/#footprintWKT)|
-|precision      |`Integer`  |Precision of the coordinates in meters, i.e. approximate radius of a circle where the point is located.|[coordinateUncertaintyInMeters](http://rs.tdwg.org/dwc/terms/#coordinateUncertaintyInMeters)|
+|precision      |`Integer`  |Precision of the coordinates in meters, i.e. approximate radius of a circle where the point is located.|[coordinate<br/>Uncertainty<br/>InMeters](http://rs.tdwg.org/dwc/terms/#coordinateUncertaintyInMeters)|
 |gridPrecision  |`Integer`  |If this field is provided, the coordinate is generalized to the (UTM) square that contains it, in which case this field is the size of the grid considered. This field is ignored if the CRS is not projected.||
 |year           |`Integer`  |Year of the inventory.|[year](http://rs.tdwg.org/dwc/terms/#year)|
 |month          |`Integer`  |Month of the inventory.|[month](http://rs.tdwg.org/dwc/terms/#month)|
