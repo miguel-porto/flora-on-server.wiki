@@ -22,6 +22,18 @@ Represents a "taxonomic" entity. These entities are not names: they represent th
 ## Territory
 Represents a geographical area.
 ## SpeciesList
+Represents an inventory of taxa at a given location. If the data pertains to occasional observations, the fields relating to the inventory are left blank.
+
+| Field         | Type      | Description                                                                         |
+|---------------|-----------|-------------------------------------------------------------------------------------|
+|latitude       |`Float`    |Decimal latitude of the inventory. May be exact or approximate (see precision).|
+|longitude      |`Float`    |Decimal longitude of the inventory. May be exact or approximate (see precision).|
+|datum          |`String`   |EPSG datum code|
+|geometry       |`String`   |The geometry representing this inventory, in [Well-Known Text format](https://en.wikipedia.org/wiki/Well-known_text). May be of types `POINT`, `LINESTRING`, `POLYGON`|
+|precision      |`Integer`  |Precision of the coordinates in meters, i.e. approximate radius of a circle where the point is located.|
+|gridPrecision  |`Integer`  |If this field is provided, the coordinate is generalized to the UTM square that contains it, in which case this field is the size of the UTM grid considered.|
+
+
 ## Character
 ## Attribute
 ## Author
