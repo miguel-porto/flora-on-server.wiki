@@ -24,22 +24,31 @@ Represents a geographical area.
 ## SpeciesList
 Represents an inventory of taxa at a given location. If the data pertains to occasional observations, the fields relating to the inventory are left blank.
 
-| Field         | Type      | Description                                                                         |
-|---------------|-----------|-------------------------------------------------------------------------------------|
-|latitude       |`Float`    |Decimal latitude of the inventory. May be exact or approximate (see precision).|
-|longitude      |`Float`    |Decimal longitude of the inventory. May be exact or approximate (see precision).|
-|CRS            |`String`   |EPSG code of the Coordinate Reference System. Defaults to EPSG:4326 (geographic coordinates in WGS 84)|
-|elevation      |`Float`    |Elevation, in meters.|
-|geometry       |`String`   |The geometry representing this inventory, in [Well-Known Text format](https://en.wikipedia.org/wiki/Well-known_text). May contain geometries of types `POINT`, `LINESTRING`, `POLYGON`|
-|precision      |`Integer`  |Precision of the coordinates in meters, i.e. approximate radius of a circle where the point is located.|
-|gridPrecision  |`Integer`  |If this field is provided, the coordinate is generalized to the (UTM) square that contains it, in which case this field is the size of the grid considered. This field is ignored if the CRS is not projected.|
-|year           |`Integer`  |Year of the inventory.|
-|month          |`Integer`  |Month of the inventory.|
-|day            |`Integer`  |Day of the inventory.|
-|complete       |`boolean`  |Did the observer record all taxa he was able to detect in the sampled area? `true` implies that the area of the inventory or a polygon geometry must be given.|
-|area           |`Float`    |Area, in square meters, that was sampled, in case this was a complete inventory.|
-|habitat        |`String`   |Textual description of the habitat. It may be free text, or text from previously standardized categories.|
-
+| Field         | Type      | Description                                                     |DWC direct equivalent|
+|---------------|-----------|-----------------------------------------------------------------|---------------------|
+|latitude       |`Float`    |Decimal latitude of the inventory. May be exact or approximate (see precision).|[decimalLatitude](http://rs.tdwg.org/dwc/terms/#decimalLatitude)|
+|longitude      |`Float`    |Decimal longitude of the inventory. May be exact or approximate (see precision).|[decimalLongitude](http://rs.tdwg.org/dwc/terms/#decimalLongitude)|
+|SRS            |`String`   |EPSG code of the Spatial Reference System. Defaults to EPSG:4326 (geographic coordinates in WGS 84)|[geodeticDatum](http://rs.tdwg.org/dwc/terms/#geodeticDatum)*|
+|elevation      |`Float`    |Mean elevation, in meters.|[verbatimElevation](http://rs.tdwg.org/dwc/terms/#verbatimElevation)*|
+|geometry       |`String`   |The geometry representing this inventory, in [Well-Known Text format](https://en.wikipedia.org/wiki/Well-known_text). May contain geometries of types `POINT`, `LINESTRING`, `POLYGON`|[footprintWKT](http://rs.tdwg.org/dwc/terms/#footprintWKT)|
+|precision      |`Integer`  |Precision of the coordinates in meters, i.e. approximate radius of a circle where the point is located.|[coordinateUncertaintyInMeters](http://rs.tdwg.org/dwc/terms/#coordinateUncertaintyInMeters)|
+|gridPrecision  |`Integer`  |If this field is provided, the coordinate is generalized to the (UTM) square that contains it, in which case this field is the size of the grid considered. This field is ignored if the CRS is not projected.||
+|year           |`Integer`  |Year of the inventory.|[year](http://rs.tdwg.org/dwc/terms/#year)|
+|month          |`Integer`  |Month of the inventory.|[month](http://rs.tdwg.org/dwc/terms/#month)|
+|day            |`Integer`  |Day of the inventory.|[day](http://rs.tdwg.org/dwc/terms/#day)|
+|complete       |`boolean`  |Did the observer record all taxa he was able to detect in the sampled area? `true` implies that the area of the inventory or a polygon geometry must be given.||
+|area           |`Float`    |Area, in square meters, that was sampled, in case this was a complete inventory.||
+|habitat        |`String`   |Textual description of the habitat. It may be free text, or text from previously standardized categories.||
+|pubNotes       |`String`   |Public comments to be associated with this inventory.||
+|privNotes      |`String`   |Private comments to be associated with this inventory.||
+|tags           |Array of `String`|List of custom tags to associate with the inventory, for filtering and organization purposes||
+|observers      |Array of `String`|List of observers/authors of this inventory. *The first author will be marked as the main author*.||
+|colectors      |Array of `String`|List of collectors, in case this is a record form herbarium specimen.||
+|dets           |Array of `String`|List of determiners, in case this is a record form herbarium specimen.||
+|locality       |`String`   |The most accurate description of the location of this inventory.||
+|municipality   |`String`   |Administrative division.||
+|province       |`String`   |Administrative division.||
+|county         |`String`   |Administrative division.||
 
 ## Character
 ## Attribute
