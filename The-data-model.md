@@ -28,10 +28,17 @@ Represents an inventory of taxa at a given location. If the data pertains to occ
 |---------------|-----------|-------------------------------------------------------------------------------------|
 |latitude       |`Float`    |Decimal latitude of the inventory. May be exact or approximate (see precision).|
 |longitude      |`Float`    |Decimal longitude of the inventory. May be exact or approximate (see precision).|
-|datum          |`String`   |EPSG datum code|
-|geometry       |`String`   |The geometry representing this inventory, in [Well-Known Text format](https://en.wikipedia.org/wiki/Well-known_text). May be of types `POINT`, `LINESTRING`, `POLYGON`|
+|CRS            |`String`   |EPSG code of the Coordinate Reference System. Defaults to EPSG:4326 (geographic coordinates in WGS 84)|
+|elevation      |`Float`    |Elevation, in meters.|
+|geometry       |`String`   |The geometry representing this inventory, in [Well-Known Text format](https://en.wikipedia.org/wiki/Well-known_text). May contain geometries of types `POINT`, `LINESTRING`, `POLYGON`|
 |precision      |`Integer`  |Precision of the coordinates in meters, i.e. approximate radius of a circle where the point is located.|
-|gridPrecision  |`Integer`  |If this field is provided, the coordinate is generalized to the UTM square that contains it, in which case this field is the size of the UTM grid considered.|
+|gridPrecision  |`Integer`  |If this field is provided, the coordinate is generalized to the (UTM) square that contains it, in which case this field is the size of the grid considered. This field is ignored if the CRS is not projected.|
+|year           |`Integer`  |Year of the inventory.|
+|month          |`Integer`  |Month of the inventory.|
+|day            |`Integer`  |Day of the inventory.|
+|complete       |`boolean`  |Did the observer record all taxa he was able to detect in the sampled area? `true` implies that the area of the inventory or a polygon geometry must be given.|
+|area           |`Float`    |Area, in square meters, that was sampled, in case this was a complete inventory.|
+|habitat        |`String`   |Textual description of the habitat. It may be free text, or text from previously standardized categories.|
 
 
 ## Character
