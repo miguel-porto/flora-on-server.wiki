@@ -24,6 +24,8 @@ Represents a geographical area.
 ## SpeciesList
 Represents an inventory of taxa at a given location. If the data pertains to occasional observations, the fields relating to the inventory are left blank.
 
+The list of taxa in an inventory is not a field, taxa observations are connected with graph links.
+
 | Field         | Type            | Description                                                     |DWC direct<br/>equivalent|
 |---------------|-----------------|-----------------------------------------------------------------|-------------------------|
 |latitude       |`Float`          |Decimal latitude of the inventory. May be exact or approximate (see precision).|[decimal<br/>Latitude](http://rs.tdwg.org/dwc/terms/#decimalLatitude)|
@@ -40,15 +42,15 @@ Represents an inventory of taxa at a given location. If the data pertains to occ
 |habitat        |`String`         |Textual description of the habitat. It may be free text, or text from previously standardized categories.||
 |pubNotes       |`String`         |Public comments to be associated with this inventory.||
 |privNotes      |`String`         |Private comments to be associated with this inventory.||
-|tags           |Array of `String`|List of custom tags to associate with the inventory, for filtering and organization purposes||
+|tags           |Array of `String`|List of custom tags to associate with the inventory, for filtering and organization purposes.||
 |observers      |Array of `String`|List of observers/authors of this inventory. *The first author will be marked as the main author*.|[recordedBy](http://rs.tdwg.org/dwc/terms/#recordedBy)|
 |colectors      |Array of `String`|List of collectors, in case this is a record form herbarium specimen.||
 |dets           |Array of `String`|List of determiners, in case this is a record form herbarium specimen.||
 |verbLocality   |`String`         |The original textual description of the location of this inventory.|[verbatim<br/>Locality](http://rs.tdwg.org/dwc/terms/#verbatimLocality)|
-|locality       |`String`         |The nearest toponym of the location of this inventory.|[locality](http://rs.tdwg.org/dwc/terms/#locality)*|
-|municipality   |`String`         |Administrative division.||
-|province       |`String`         |Administrative division.||
-|county         |`String`         |Administrative division.||
+|locality       |`String`         |The nearest toponym to the location of this inventory.|[locality](http://rs.tdwg.org/dwc/terms/#locality)*|
+|municipality   |`String`         |Administrative division.|[municipality](http://rs.tdwg.org/dwc/terms/#municipality)|
+|province       |`String`         |Administrative division.|[stateProvince](http://rs.tdwg.org/dwc/terms/#stateProvince)|
+|county         |`String`         |Administrative division.|[county](http://rs.tdwg.org/dwc/terms/#county)|
 |code           |`String`         |User-supplied ID of this inventory. Does not need to be unique. Unique IDs are internal to the database.||
 |threats        |`String`         |Textual description of threats observed in this location.||
 |maintainer     |`String`         |The name of the person who was/is responsible for inserting/processing/georreferencing this inventory/record.||
@@ -57,6 +59,7 @@ Represents an inventory of taxa at a given location. If the data pertains to occ
 |aspect         |`String`         |Orientation, either in degrees or as textual acronym.||
 |slope          |`Integer`        |Estimated slope, in percentage.||
 |meanHeight     |`Float`          |||
+|geology        |`String`         |Geology/lithology.||
 
 ## Character
 ## Attribute

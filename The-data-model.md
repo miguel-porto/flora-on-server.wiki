@@ -7,20 +7,21 @@ This page describes the existing types of nodes (vertexes) and the types of rela
 ## TaxEnt
 Represents a "taxonomic" entity. These entities are not names: they represent the biological entity, i.e., groups of populations that are deemed to belong to the same biological entity. See a detailed explanation [here](https://github.com/miguel-porto/flora-on-server/tree/016d769249341a23f31242ab9d9e69847aab8ae7#the-new-taxonomic-concept-in-flora-on).
 
-| Field | Type | Description |
-|-------|------|-------------|
-|name|`String`||
-|author|`String`||
-|rank|[`TaxonRanks`](https://github.com/miguel-porto/flora-on-server/blob/016d769249341a23f31242ab9d9e69847aab8ae7/webadmin/src/main/java/pt/floraon/driver/Constants.java#L45)||
+| Field    | Type | Description |
+|----------|------|-------------|
+|name      |`String`||
+|author    |`String`||
+|rank      |[`TaxonRanks`](https://github.com/miguel-porto/flora-on-server/blob/016d769249341a23f31242ab9d9e69847aab8ae7/webadmin/src/main/java/pt/floraon/driver/Constants.java#L45)||
 |annotation|`String`||
-|sensu|`String`||
-|current|`Boolean`||
-|name|`String`||
-|worldDistribution Completeness|[`WorldNative...`](https://github.com/miguel-porto/flora-on-server/blob/016d769249341a23f31242ab9d9e69847aab8ae7/webadmin/src/main/java/pt/floraon/driver/Constants.java#L192)|Whether or not the world **native** distribution is complete, regardless of incompleteness in the exotic distribution.|
-|territoriesWith CompleteDistribution|Array of `String`|The IDs of the largest territories for which the distribution of the taxon is complete (**both** native and exotic)|
+|sensu     |`String`||
+|current   |`Boolean`||
+|name      |`String`||
+|worldDistribution<br/>Completeness|[`WorldNative...`](https://github.com/miguel-porto/flora-on-server/blob/016d769249341a23f31242ab9d9e69847aab8ae7/webadmin/src/main/java/pt/floraon/driver/Constants.java#L192)|Whether or not the world **native** distribution is complete, regardless of incompleteness in the exotic distribution.|
+|territoriesWith<br/>CompleteDistribution|Array of `String`|The IDs of the largest territories for which the distribution of the taxon is complete (**both** native and exotic)|
 
 ## Territory
-Represents a geographical area.
+Represents an arbitrary geographical area.
+
 ## SpeciesList
 Represents an inventory of taxa at a given location. If the data pertains to occasional observations, the fields relating to the inventory are left blank.
 
@@ -40,7 +41,7 @@ Represents an inventory of taxa at a given location. If the data pertains to occ
 |habitat        |`String`         |Textual description of the habitat. It may be free text, or text from previously standardized categories.||
 |pubNotes       |`String`         |Public comments to be associated with this inventory.||
 |privNotes      |`String`         |Private comments to be associated with this inventory.||
-|tags           |Array of `String`|List of custom tags to associate with the inventory, for filtering and organization purposes||
+|tags           |Array of `String`|List of custom tags to associate with the inventory, for filtering and organization purposes.||
 |observers      |Array of `String`|List of observers/authors of this inventory. *The first author will be marked as the main author*.|[recordedBy](http://rs.tdwg.org/dwc/terms/#recordedBy)|
 |colectors      |Array of `String`|List of collectors, in case this is a record form herbarium specimen.||
 |dets           |Array of `String`|List of determiners, in case this is a record form herbarium specimen.||
@@ -58,6 +59,9 @@ Represents an inventory of taxa at a given location. If the data pertains to occ
 |slope          |`Integer`        |Estimated slope, in percentage.||
 |meanHeight     |`Float`          |||
 |geology        |`String`         |Geology/lithology.||
+|taxa           |Array of `TaxonObservation`|List of taxon observations in this inventory. See `TaxonObservation`.||
+
+## TaxonObservation
 
 ## Character
 ## Attribute
