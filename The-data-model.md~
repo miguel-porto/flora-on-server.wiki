@@ -70,7 +70,9 @@ The SpeciesList does not have data about the observed taxa. The observed taxa ar
 ## SYNONYM
 ## HYBRID_OF
 ## OBSERVED_IN
-Represents the observation of a taxon (possibly not identified) in a [`SpeciesList`](#SpeciesList) (inventory).
+Represents the observation of a taxon (possibly not identified) in a [`SpeciesList`](#specieslist) (inventory).
+
+The taxon ID is not part of the observation - the [taxon entity](#taxent) is connected as the starting vertex of this graph link.
 
 | Field          | Type            | Description                                                     |DWC direct<br/>equivalent|
 |----------------|-----------------|-----------------------------------------------------------------|-------------------------|
