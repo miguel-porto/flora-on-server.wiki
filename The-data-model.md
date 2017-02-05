@@ -25,6 +25,8 @@ Represents an arbitrary geographical area.
 ## SpeciesList
 Represents an inventory of taxa at a given location. If the data pertains to occasional observations, the fields relating to the inventory are left blank.
 
+The SpeciesList does not have data about the observed taxa. The observed taxa are represented as graph links instead. See OBSERVED_IN.
+
 | Field         | Type            | Description                                                     |DWC direct<br/>equivalent|
 |---------------|-----------------|-----------------------------------------------------------------|-------------------------|
 |latitude       |`Float`          |Decimal latitude of the inventory. May be exact or approximate (see precision).|[decimal<br/>Latitude](http://rs.tdwg.org/dwc/terms/#decimalLatitude)|
@@ -59,9 +61,6 @@ Represents an inventory of taxa at a given location. If the data pertains to occ
 |slope          |`Integer`        |Estimated slope, in percentage.||
 |meanHeight     |`Float`          |||
 |geology        |`String`         |Geology/lithology.||
-|taxa           |Array of `TaxonObservation`|List of taxon observations in this inventory. See `TaxonObservation`.||
-
-## TaxonObservation
 
 ## Character
 ## Attribute
@@ -70,6 +69,29 @@ Represents an inventory of taxa at a given location. If the data pertains to occ
 ## PART_OF
 ## SYNONYM
 ## HYBRID_OF
+## OBSERVED_IN
+Represents the observation of a taxon (possibly not identified) in a [`SpeciesList`](#SpeciesList) (inventory).
+
+The taxon ID is not part of the observation - the [taxon entity](#taxent) is connected as the starting vertex of this graph link.
+
+| Field          | Type            | Description                                                     |DWC direct<br/>equivalent|
+|----------------|-----------------|-----------------------------------------------------------------|-------------------------|
+|phenoState      |`String`         |Phenological state of the observed individuals. See [`PhenologicalStates`](https://github.com/miguel-porto/flora-on-server/blob/b5edec51a7f5e0064225acbe0673160676a2266a/webadmin/src/main/java/pt/floraon/driver/Constants.java#L102) for possible values.||
+|naturalization  |`String`         |Whether the presence of this taxon in this location is wild or cultivated. One of `WILD`, `CULTIVATED`.||
+|confidence      |`String`         |Confidence of the identification. One of `CERTAIN`, `ALMOST_SURE`, `DOUBTFUL`.||
+|verbTaxon       |`String`         |In cases where identification was not possible, a memo to aid the user recall how the observed plant was like.||
+|comment         |`String`         |Comment to be associated with this taxon in the inventory.||
+|labelData       |`String`         |For herbarium vouchers only. Text written in the herbarium sheet label.||
+|accession       |`String`         |For herbarium vouchers only. The herbarium accession code.||
+|abundance       |`String`         |The number of individuals observed, as an exact number or a range.||
+|typeOfEstimate  |`String`         |How the number of individuals observed was estimated. See [`TypeOfPopulationEstimate`](https://github.com/miguel-porto/flora-on-server/blob/master/webadmin/src/main/java/pt/floraon/redlistdata/RedListEnums.java#L114) for possible values.||
+|cover           |`String`         |The cover of this taxon in the sampled area.||
+|coverScale      |`String`         |The type of index used to estimate cover. One of `PERCENT_AREA`, `BRAUN_BLANQUET`, `TEXTUAL`, `AREA`, `OTHER_SCALE`||
+|hasPhoto        |`boolean`        |Was this taxon, at this location, photographed?||
+|hasSpecimen     |`boolean`        |Was this taxon, at this location, collected?||
+|institutionCode |`String`         |The herbarium code where the specimen is preserved.||
+|validationStatus|`String`         |The validation status of this observation. One of `SPECIMEN_VERIFIED`, `ASSUMED_CORRECT`, `PROBABLY_WRONG`, `WRONG`||
+
 ## EXISTS_IN
 Describes the relationship between a [`TaxEnt`](#taxent) and a [`Territory`](#territory).
 
