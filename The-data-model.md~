@@ -3,6 +3,12 @@
 All data in Flora-On is stored in a graph: taxonomy, distribution and native status, occurrences, morphology, images, etc.
 
 This page describes the existing types of nodes (vertexes) and the types of relationships used to model all types of data.
+
+| Facet      | Nodes                                         | Relationships |
+|------------|-----------------------------------------------|---------------|
+|Taxonomy    |[`TaxEnt`](#taxent), [`Territory`](#territory) | [`PART_OF`](#part_of), [`SYNONYM`](#synonym), [`HYBRID_OF`](#hybrid_of), [`BELONGS_TO`](#belongs_to), [`EXISTS_IN`](#exists_in) |
+|Occurrence  |[`SpeciesList`](#specieslist)                  | [`OBSERVED_IN`](#observed_in) |
+
 # Entities (nodes)
 ## TaxEnt
 Represents a "taxonomic" entity. These entities are not names: they represent the biological entity, i.e., groups of populations that are deemed to belong to the same biological entity. See a detailed explanation [here](https://github.com/miguel-porto/flora-on-server/tree/016d769249341a23f31242ab9d9e69847aab8ae7#the-new-taxonomic-concept-in-flora-on).
@@ -78,7 +84,7 @@ The taxon ID is not part of the observation - the [taxon entity](#taxent) is con
 |----------------|-----------------|-----------------------------------------------------------------|
 |phenoState      |`String`         |Phenological state of the observed individuals. One of `UNKNOWN`, `VEGETATIVE`, `FLOWER`, `DISPERSION`, `FLOWER_DISPERSION`. See [`PhenologicalStates`](https://github.com/miguel-porto/flora-on-server/blob/b5edec51a7f5e0064225acbe0673160676a2266a/webadmin/src/main/java/pt/floraon/driver/Constants.java#L102).|
 |naturalization  |`String`         |Whether the presence of this taxon in this location is wild or cultivated. One of `WILD`, `CULTIVATED`.|
-|confidence      |`String`         |Confidence of the identification. One of `CERTAIN`, `ALMOST_SURE`, `DOUBTFUL`.|
+|confidence      |`String`         |Confidence of the identification as provided by its author. One of `CERTAIN`, `ALMOST_SURE`, `DOUBTFUL`.|
 |verbTaxon       |`String`         |In cases where identification was not possible, a memo to aid the user recall how the observed plant was like.|
 |comment         |`String`         |Comment to be associated with this taxon in the inventory.|
 |labelData       |`String`         |For herbarium vouchers only. Text written in the herbarium sheet label.|
@@ -90,7 +96,9 @@ The taxon ID is not part of the observation - the [taxon entity](#taxent) is con
 |hasPhoto        |`boolean`        |Was this taxon, at this location, photographed?|
 |hasSpecimen     |`boolean`        |Was this taxon, at this location, collected?|
 |institutionCode |`String`         |The herbarium code where the specimen is preserved.|
-|validationStatus|`String`         |The validation status of this observation. One of `SPECIMEN_VERIFIED`, `ASSUMED_CORRECT`, `PROBABLY_WRONG`, `WRONG`|
+|validationStatus|`String`         |The validation status of this observation. One of `SPECIMEN_VERIFIED`, `ASSUMED_CORRECT`, `DOUBTFUL`, `PROBABLY_WRONG`, `WRONG`, `NOT_VALIDATED`|
+|dateInserted    |`String`         |The date when this observation was inserted in the database.|
+|uuid            |`String`         |A unique identifier of this observation.|
 
 ## EXISTS_IN
 Describes the relationship between a [`TaxEnt`](#taxent) and a [`Territory`](#territory).
