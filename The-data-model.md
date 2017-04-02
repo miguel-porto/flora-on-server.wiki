@@ -99,6 +99,7 @@ The taxon ID is not part of the observation - the [taxon entity](#taxent) is con
 |validationStatus|`String`         |The validation status of this observation. One of `SPECIMEN_VERIFIED`, `ASSUMED_CORRECT`, `DOUBTFUL`, `PROBABLY_WRONG`, `WRONG`, `NOT_VALIDATED`|
 |dateInserted    |`String`         |The date when this observation was inserted in the database.|
 |uuid            |`String`         |A unique identifier of this observation.|
+|code            |`String`         |User-supplied ID of this inventory. Does not need to be unique. 
 
 ## EXISTS_IN
 Describes the relationship between a [`TaxEnt`](#taxent) and a [`Territory`](#territory).
