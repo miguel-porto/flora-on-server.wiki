@@ -18,3 +18,7 @@ By clicking the maps:
 ![Sheet section 2](https://flora-on.pt/rla/screenshots/070-sheet-sect2b.jpg)
 ![Sheet section 2](https://flora-on.pt/rla/screenshots/080-sheet-sect2c.jpg)
 
+## User management
+![User management 1](https://flora-on.pt/rla/screenshots/users.jpg)
+![User management 2](https://flora-on.pt/rla/screenshots/users1.jpg)
+![User management 3](https://flora-on.pt/rla/screenshots/users2.jpg)
