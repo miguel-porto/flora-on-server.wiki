@@ -1,12 +1,16 @@
 ## Base taxonomy
-Taxonomy is uploaded from a tab-separated CSV table with as many columns as needed. First line is the header. The first N columns must be the taxonomic ranks in hierarchical order from left to right. Data in the columns `species` and inferior ranks should contain the epithets only. Name authorities are appended in from of the name inside curly braces.
+Taxonomy is uploaded from a tab-separated CSV table with as many columns as needed. First line is the header. The first N columns must be the taxonomic ranks in hierarchical order from left to right, up to species. In the species column, the taxon name must be fully qualified (including all infraranks and respective authors).
+
+After taxonomic columns, any number of columns specifying the native status of the species in each territory of interest may be appended. The headers of these are of the form `territory:lu`, `territory:hs`, etc. The acronym following the `:` is the short form of each territory. These columns may be filled with any one of `NATIVE`, `ENDEMIC`, or may be left blank, in case the species does not occur in the given territory.
 
 Example table:
 <table>
-<thead><tr><th>order</th><th>family</th><th>species</th><th>subspecies</th><th>form</th></tr></thead>
+<thead><tr><th>order</th><th>family</th><th>species</th><th>territory:lu</th><th>territory:az</th><th>territory:ma</th><th>territory:ib</th></tr></thead>
 <tbody>
-<tr><td>Alismatales</td><td>Alismataceae</td><td>Baldellia repens (Lam.) Ooststr. ex Lawalr</td><td>baetica Talavera & Casimiro-Soriguer</td><td></td></tr>
-<tr><td>Dipsacales</td><td>Valerianaceae</td><td>Valerianella coronata (L.) DC.</td><td></td><td>pumila (L.) Devesa, J.López & R.Gonzalo</td></tr>
+<tr><td>Alismatales</td><td>Alismataceae</td><td>Baldellia repens (Lam.) Ooststr. ex Lawalr subsp. baetica Talavera & Casimiro-Soriguer</td><td>NATIVE</td><td></td><td></td><td>NATIVE</td></tr>
+<tr><td>Dipsacales</td><td>Valerianaceae</td><td>Valerianella dentata (L.) Pollich f. dentata</td><td>NATIVE</td><td></td><td>NATIVE</td><td>NATIVE</td></tr>
+<tr><td>Dipsacales</td><td>Valerianaceae</td><td>Valerianella multidentata Loscos & J.Pardo</td><td>NATIVE</td><td></td><td></td><td>ENDEMIC</td></tr>
+
 </tbody>
 </table>
 
