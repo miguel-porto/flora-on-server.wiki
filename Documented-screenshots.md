@@ -21,4 +21,6 @@ By clicking the maps:
 ## User management
 ![User management 1](https://flora-on.pt/rla/screenshots/users.jpg)
 ![User management 2](https://flora-on.pt/rla/screenshots/users1.jpg)
+Check the [user privileges page](https://github.com/miguel-porto/flora-on-server/wiki/User-privileges) for their descriptions
+
 ![User management 3](https://flora-on.pt/rla/screenshots/users2.jpg)
