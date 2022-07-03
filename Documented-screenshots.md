@@ -10,6 +10,7 @@
 
 ### Section 2 - Geographical distribution
 ![Sheet section 2](https://flora-on.pt/rla/screenshots/060-sheet-sect2a.jpg)
+By clicking the maps:
 ![Sheet section 2](https://flora-on.pt/rla/screenshots/070-sheet-sect2b.jpg)
 ![Sheet section 2](https://flora-on.pt/rla/screenshots/080-sheet-sect2c.jpg)
 
