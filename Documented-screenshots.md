@@ -6,8 +6,8 @@
 
 ## The assessment sheet
 ### The header tools & admin
-![Sheet section 1](https://flora-on.pt/rla/screenshots/041-sheet-admin.jpg)
-![Sheet section 1](https://flora-on.pt/rla/screenshots/042-sheet-admin2.jpg)
+![Sheet header 1](https://flora-on.pt/rla/screenshots/041-sheet-admin.jpg)
+![Sheet header 2](https://flora-on.pt/rla/screenshots/042-sheet-admin2.jpg)
 
 ### Section 1 - General taxon info
 ![Sheet section 1](https://flora-on.pt/rla/screenshots/050-sheet-sect1.jpg)
