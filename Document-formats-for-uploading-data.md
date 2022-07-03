@@ -30,7 +30,7 @@ These pertain to the inventory, i.e. a list of taxon observations.
 <tr><td>y</td><td>The Y coordinate (northing), in UTM WGS84. This assumes the UTM zone 29</td></tr>
 <tr><td>&#8277</td><td>mgrs</td><td>The UTM square in [MGRS format](https://en.wikipedia.org/wiki/Military_Grid_Reference_System), e.g. <code>29T NG3486</code></td></tr>
 <tr><td></td><td></td><td>elevation</td><td>The altitude</td></tr>
-<tr><td></td><td></td><td>taxa</td><td>The list of taxa observed in this inventory. This can be a single taxon or a list of taxa separated by <code>+</code>. e.g. <code>cistus ladanifer+cistus crispus</code>. Taxa with doubtful identification can be suffixed with <code>?</code> and those in flower suffixed by <code>#</code>, e.g. <code>lavandula multifida#+sideritis hirsuta?</code></td></tr>
+<tr><td></td><td></td><td>taxa</td><td>The list of taxa observed in this inventory. This can be a single taxon or a list of taxa separated by <code>+</code>. e.g. <code>cistus ladanifer+cistus crispus</code>. If a list of taxa is used, taxa with doubtful identification can be suffixed with <code>?</code> and those in flower suffixed by <code>#</code>, e.g. <code>lavandula multifida#+sideritis hirsuta?</code>. If, otherwise, taxon-level fields are to be used, then specify one taxon per line.</td></tr>
 <tr><td rowspan="4">only one of</td><td>&#8277</td><td>date</td><td>The date of the inventory. This can be a precise date e.g. <code>12-9-2007</code> or a vague date using question marks e.g. <code>23-5-?</code></td></tr>
 <tr><td rowspan="3">&#8277</td><td>year ano</td><td>The year.</td></tr>
 <tr><td>month</td><td>The month.</td></tr>
