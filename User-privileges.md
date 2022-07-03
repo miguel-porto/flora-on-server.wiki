@@ -45,4 +45,105 @@
 </ul></td>
 </tr>
 
+<tr><td>Edit all textual</td>
+<td><ul>
+  <li>Fully edit the textual descriptive fields of all sections of the red list assement sheets (i.e. fields numbered x.1)</li>
+</ul></td>
+</tr>
+
+<tr><td>Edit sections 1-8</td>
+<td><ul>
+  <li>Fully edit red list assement sheet Sections 1-8</li>
+</ul></td>
+</tr>
+
+<tr><td>Edit 1.4</td>
+<td><ul>
+</ul></td>
+</tr>
+
+<tr><td>Edit 7.3</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Edit 4.2</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Edit 6.2</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Edit 9.1 - 9.4</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Edit 9.7, 9.9.2</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Review (9.8, 9.9.3)</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Publish (9.9.4)</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Validate (9.9.5, 10.2)</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Edit 9.5, 9.6, 9.6.1, 9.9.1</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Edit 9.3, 9.4.5</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Review (10.1)</td>
+<td><ul>
+  <li>Review red list assessment sheets, i.e., edit Section 10.1</li>
+</ul></td>
+</tr>
+<tr><td>View validation comments (10.2)</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Reply to reviewer and/or validator (sect. 11)</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Manage versions</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Create RedList datasets</td>
+<td><ul>
+  <li>Create new regional Red Lists for a territory</li>
+</ul></td>
+</tr>
+<tr><td>Modify taxon details</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Modify territories</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Edit full checklist</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Manage habitats</td>
+<td><ul>
+</ul></td>
+</tr>
+<tr><td>Manage RedList users</td>
+<td><ul>
+  <li>Create, modify and delete users</li>
+  <li>Assign and revoke privileges to users</li>
+</ul></td>
+</tr>
 </table>
