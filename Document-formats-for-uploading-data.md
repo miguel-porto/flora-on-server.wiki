@@ -5,8 +5,8 @@ Example table:
 <table>
 <thead><tr><th>order</th><th>family</th><th>species</th><th>subspecies</th><th>form</th></tr></thead>
 <tbody>
-<tr><td>Alismatales</td><td>Alismataceae</td><td>repens (Lam.) Ooststr. ex Lawalr</td><td>baetica Talavera & Casimiro-Soriguer</td><td></td></tr>
-<tr><td>Dipsacales</td><td>Valerianaceae</td><td>coronata (L.) DC.</td><td></td><td>pumila (L.) Devesa, J.López & R.Gonzalo</td></tr>
+<tr><td>Alismatales</td><td>Alismataceae</td><td>Baldellia repens (Lam.) Ooststr. ex Lawalr</td><td>baetica Talavera & Casimiro-Soriguer</td><td></td></tr>
+<tr><td>Dipsacales</td><td>Valerianaceae</td><td>Valerianella coronata (L.) DC.</td><td></td><td>pumila (L.) Devesa, J.López & R.Gonzalo</td></tr>
 </tbody>
 </table>
 
