@@ -1,3 +1,5 @@
+Each user has a list of privileges, defining which operations he can make. A user without privileges can only add observation records and read the red list assessment sheets.
+
 <table>
 <tr><th>Privilege</th><th>The user can:</th></tr>
 <tr><td>View full sheet</td>
