@@ -12,3 +12,4 @@
 ![Sheet section 2](https://flora-on.pt/rla/screenshots/060-sheet-sect2a.jpg)
 ![Sheet section 2](https://flora-on.pt/rla/screenshots/070-sheet-sect2b.jpg)
 ![Sheet section 2](https://flora-on.pt/rla/screenshots/080-sheet-sect2c.jpg)
+![Sheet section 2](https://flora-on.pt/rla/screenshots/080-sheet-sect2c.svg)
