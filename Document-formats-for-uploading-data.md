@@ -18,7 +18,7 @@ Example table:
 Occurrence records are uploaded from a tab-separated CSV table with as many columns as needed. First line is the header. All columns are optional.
 
 ### Inventory-level fields
-These pertain to the inventory, i.e. a list of taxon observations.
+These pertain to the inventory, i.e. a list of taxon observations. **Taxon observations are grouped in the same inventory** if they have the **same `code`** OR, if `code` is missing, if they have the **same coordinates, same date and same observers**.
 
 <table>
 <tr><th colspan="2"></th><th>Field name</th><th>Description</th></tr>
