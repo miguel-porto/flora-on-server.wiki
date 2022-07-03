@@ -17,24 +17,25 @@ Example table:
 ## Occurrence records
 Occurrence records are uploaded from a tab-separated CSV table with as many columns as needed. First line is the header. All columns are optional.
 
-### Inventory level fields
+### Inventory-level fields
+These pertain to the inventory, i.e. a list of taxon observations.
 
 <table>
 <tr><th colspan="2"></th><th>Field name</th><th>Description</th></tr>
-<tr><td rowspan="7">only one of</td><td rowspan="2">&#8277</td><td>latitude</td><td>The latitude of the inventory, in decimal degrees (e.g. `37.54778`) or DMS (e.g. `37º26'13.4'' N`)</td></tr>
-<tr><td>longitude</td><td>The longitude of the inventory, in decimal degrees (e.g. `37.54778 -8.34667`) or DMS (e.g. `7º12'56.3'' W`)</td></tr>
-<tr><td>&#8277</td><td>coordinates</td><td>The complete coordinates of the inventory in the form latitude, longitude. e.g. `37.54778 -8.34667</td></tr>
+<tr><td rowspan="7">only one of</td><td rowspan="2">&#8277</td><td>latitude</td><td>The latitude of the inventory, in decimal degrees (e.g. <code>37.54778</code>) or DMS (e.g. <code>37º26'13.4'' N</code>)</td></tr>
+<tr><td>longitude</td><td>The longitude of the inventory, in decimal degrees (e.g. <code>37.54778 -8.34667</code>) or DMS (e.g. <code>7º12'56.3'' W</code>)</td></tr>
+<tr><td>&#8277</td><td>coordinates</td><td>The complete coordinates of the inventory in the form latitude, longitude. e.g. <code>37.54778 -8.34667</code></td></tr>
 <tr><td>&#8277</td><td>wkt_geom</td><td>The geographical expression of the inventory, in WKT format. Currently only pointz is supported.</td></tr>
 <tr><td rowspan="2">&#8277</td><td>x</td><td>The X coordinate (easting), in UTM WGS84. This assumes the UTM zone 29</td></tr>
 <tr><td>y</td><td>The Y coordinate (northing), in UTM WGS84. This assumes the UTM zone 29</td></tr>
-<tr><td>&#8277</td><td>mgrs</td><td>The UTM square in [MGRS format](https://en.wikipedia.org/wiki/Military_Grid_Reference_System), e.g. `29T NG3486`</td></tr>
+<tr><td>&#8277</td><td>mgrs</td><td>The UTM square in [MGRS format](https://en.wikipedia.org/wiki/Military_Grid_Reference_System), e.g. <code>29T NG3486</code></td></tr>
 <tr><td></td><td></td><td>elevation</td><td>The altitude</td></tr>
-<tr><td></td><td></td><td>taxa</td><td>The list of taxa observed in this inventory. This can be a single taxon or a list of taxa separated by `+`. e.g. `cistus ladanifer+cistus crispus`. Taxa with doubtful identification can be suffixed with `?` and those in flower suffixed by `#`, e.g. `lavandula multifida#+sideritis hirsuta?`</td></tr>
-<tr><td rowspan="4">only one of</td><td>&#8277</td><td>date</td><td>The date of the inventory. This can be a precise date e.g. `12-9-2007` or a vague date using question marks e.g. `23-5-?`</td></tr>
+<tr><td></td><td></td><td>taxa</td><td>The list of taxa observed in this inventory. This can be a single taxon or a list of taxa separated by <code>+</code>. e.g. <code>cistus ladanifer+cistus crispus</code>. Taxa with doubtful identification can be suffixed with <code>?</code> and those in flower suffixed by <code>#</code>, e.g. <code>lavandula multifida#+sideritis hirsuta?</code></td></tr>
+<tr><td rowspan="4">only one of</td><td>&#8277</td><td>date</td><td>The date of the inventory. This can be a precise date e.g. <code>12-9-2007</code> or a vague date using question marks e.g. <code>23-5-?</code></td></tr>
 <tr><td rowspan="3">&#8277</td><td>year ano</td><td>The year.</td></tr>
 <tr><td>month</td><td>The month.</td></tr>
 <tr><td>day</td><td>The day.</td></tr>
-<tr><td></td><td></td><td>precision</td><td>The precision of the coordinates. This can be a single number (e.g. `1km`), which denotes a radius around the given coordinate, or a square (e.g. `500x500m`), which denotes the size of the UTM square where the point is located.</td></tr>
+<tr><td></td><td></td><td>precision</td><td>The precision of the coordinates. This can be a single number (e.g. <code>1km</code>), which denotes a radius around the given coordinate, or a square (e.g. <code>500x500m</code>), which denotes the size of the UTM square where the point is located.</td></tr>
 <tr><td></td><td></td><td>locality</td><td>The description of the locality.</td></tr>
 <tr><td></td><td></td><td>municipality</td><td>The municipality of the locality.</td></tr>
 <tr><td></td><td></td><td>province</td><td>The province of the locality.</td></tr>
@@ -49,19 +50,20 @@ Occurrence records are uploaded from a tab-separated CSV table with as many colu
 </table>
 
 ### Taxon-level fields
+These pertain to each of the observations within an inventory. Note that each observation may have its own geographical coordinates. If these are left blank, the inventory coordinated will be used.
+
 <table>
-<tr><th colspan="2"></th><th>Field name</th><th>Description</th></tr>
 <tr><td></td><td></td><td>gpscode</td><td>The short code of the GPS point of the occurrence.</td></tr>
-<tr><td></td><td></td><td>abundance</td><td>The estimation of the number of individuals present of this taxon. Can be a number or an interval (e.g.`1200-1600`). Not to be confused with `coverIndex`.</td></tr>
+<tr><td></td><td></td><td>abundance</td><td>The estimation of the number of individuals present of this taxon. Can be a number or an interval (e.g.<code>1200-1600</code>). Not to be confused with <code>coverIndex</code>.</td></tr>
 <tr><td></td><td></td><td>coverIndex</td><td>The cover of this taxon, as text. Can be written in any user-defined scale.</td></tr>
-<tr><td></td><td></td><td>typeofestimate</td><td>The type of estimation for the number of individuals. One of: `e` Numerical estimate `c` Exact count `g` Rough estimate</td></tr>
+<tr><td></td><td></td><td>typeofestimate</td><td>The type of estimation for the number of individuals. One of: <code>e</code> Numerical estimate <code>c</code> Exact count <code>g</code> Rough estimate</td></tr>
 <tr><td></td><td></td><td>comment</td><td>Public notes about this occurrence.</td></tr>
 <tr><td></td><td></td><td>privatenote privateComment</td><td>Private notes about this occurrence.</td></tr>
-<tr><td></td><td></td><td>phenostate</td><td>The phenological state of this taxon. One of: `f` Flower `d` Dispersion `fd` Flower+Dispersion `v` Vegetative `r` Resting `c` Immature fruit `fc` Flower+Immature fruit</td></tr>
-<tr><td></td><td></td><td>confidence</td><td>The confidence in the identification by the observers. One of: `c` Quite certain `a` Almost sure `d` Doubtful</td></tr>
-<tr><td></td><td></td><td>naturalization</td><td>If this specimen is wild, cultivated or escaped from culture. One of: `w` Wild `e` Escaped `c` Cultivated</td></tr>
-<tr><td></td><td></td><td>excludeReason</td><td>If this occurrence is to be excluded from analyses, for what reason. One of: `d` Destroyed `m` Probably misidentified `w` Wrong coordinates `e` Escaped from cultivation `i` Introduced `o` Other reason</td></tr>
-<tr><td></td><td></td><td>hasphoto</td><td>Whether and which photos were taken. One of: `s` Specimen photo `a` Threat photo `sa` Specimen+Threat photo</td></tr>
+<tr><td></td><td></td><td>phenostate</td><td>The phenological state of this taxon. One of: <code>f</code> Flower <code>d</code> Dispersion <code>fd</code> Flower+Dispersion <code>v</code> Vegetative <code>r</code> Resting <code>c</code> Immature fruit <code>fc</code> Flower+Immature fruit</td></tr>
+<tr><td></td><td></td><td>confidence</td><td>The confidence in the identification by the observers. One of: <code>c</code> Quite certain <code>a</code> Almost sure <code>d</code> Doubtful</td></tr>
+<tr><td></td><td></td><td>naturalization</td><td>If this specimen is wild, cultivated or escaped from culture. One of: <code>w</code> Wild <code>e</code> Escaped <code>c</code> Cultivated</td></tr>
+<tr><td></td><td></td><td>excludeReason</td><td>If this occurrence is to be excluded from analyses, for what reason. One of: <code>d</code> Destroyed <code>m</code> Probably misidentified <code>w</code> Wrong coordinates <code>e</code> Escaped from cultivation <code>i</code> Introduced <code>o</code> Other reason</td></tr>
+<tr><td></td><td></td><td>hasphoto</td><td>Whether and which photos were taken. One of: <code>s</code> Specimen photo <code>a</code> Threat photo <code>sa</code> Specimen+Threat photo</td></tr>
 <tr><td></td><td></td><td>hasspecimen</td><td>How many specimens were collected, if any.</td></tr>
 <tr><td rowspan="3">only one of</td><td rowspan="2">&#8277</td><td>observationlatitude</td><td>The latitude of this occurrence, which can be different from the Inventory. In decimal degrees or DMS.</td></tr>
 <tr><td>observationlongitude</td><td>The longitude of this occurrence, which can be different from the Inventory. In decimal degrees or DMS.</td></tr>
