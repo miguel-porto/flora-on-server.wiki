@@ -151,3 +151,8 @@ Each user has a list of privileges, defining which operations he can make. A use
 </ul></td>
 </tr>
 </table>
+
+## Typical user roles
+* Text author: `Edit sections 1-8`, `Reply to reviewer and/or validator (sect. 11)`, `Edit 9.5, 9.6, 9.6.1, 9.9.1`
+* Assessor:
+* Reviewer: `Review (9.8, 9.9.3)`, `Review (10.1)`
