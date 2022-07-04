@@ -119,6 +119,8 @@ Each user has a list of privileges, defining which operations he can make. A use
 </tr>
 <tr><td>Manage versions</td>
 <td><ul>
+  <li>Save and delete saved versions of assessment sheets</li>
+  <li>Unlock the edition of individual assessment sheets, overriding the global lock in the red list settings</li>
 </ul></td>
 </tr>
 <tr><td>Create RedList datasets</td>
