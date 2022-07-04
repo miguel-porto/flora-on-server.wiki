@@ -153,6 +153,9 @@ Each user has a list of privileges, defining which operations he can make. A use
 </table>
 
 ## Typical user roles
+For all roles, `View full sheet` shall be selected.
+
 * Text author: `Edit sections 1-8`, `Reply to reviewer and/or validator (sect. 11)`, `Edit 9.5, 9.6, 9.6.1, 9.9.1`
-* Assessor:
+* Assessor: `Edit sections 1-8`, `Reply to reviewer and/or validator (sect. 11)`, `Edit 9.5, 9.6, 9.6.1, 9.9.1`, `Edit 9.1 - 9.4`, `Edit 9.7, 9.9.2`
 * Reviewer: `Review (9.8, 9.9.3)`, `Review (10.1)`
+* Validator: `Validate (9.9.5, 10.2)`, `View occurrences`
