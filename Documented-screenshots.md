@@ -23,3 +23,7 @@ By clicking the maps:
 Check the [user privileges page](https://github.com/miguel-porto/flora-on-server/wiki/User-privileges) for their descriptions.
 ![User management 2](https://flora-on.pt/rla/screenshots/users1.jpg)
 ![User management 3](https://flora-on.pt/rla/screenshots/users2.jpg)
+
+## Red list settings
+![Settings 1](https://flora-on.pt/rla/screenshots/settings1.jpg)
+![Settings 2](https://flora-on.pt/rla/screenshots/settings2.jpg)
