@@ -20,3 +20,17 @@ imageFolder=/var/lib/tomcat9/webapps/floraon-images
 
 7. Look for the Flora-On admin password in the Tomcat log. E.g.:
 `grep /var/log/tomcat9/catalina.out -e "Flora-On admin password:"`
+
+# The `floraon.properties` file
+
+| Propery                   | Description                                                        |
+|---------------------------|--------------------------------------------------------------------|
+| arango.database           | The name of the database to create upon installation               |
+| arango.user               | The name of the DB user                                            |
+| arango.password           | The password of the DB user                                        |
+| folder                    | The absolute location of the folder to store temporary files       |
+| imageFolder               | The absolute location of the folder to store user uploaded images  |
+| contextPath               | The web root where Flora-On was deployed. Defaults to empty        |
+| defaultINaturalistProject | The name of iNaturalist's project from which to fetch observations |
+| threatsEnumeration        | One of `ThreatsPlants` or`ThreatsInvertebrates`                    |
+| offline                   | `true` to not depend on remote resources like fonts                |
