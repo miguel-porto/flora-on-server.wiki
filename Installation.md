@@ -32,7 +32,8 @@ This file should be created directly in the Tomcat's webapps folder, e.g. in `/v
 | folder                    | The absolute location of the folder to store temporary files       |
 | imageFolder               | The absolute location of the folder to store user uploaded images  |
 | contextPath               | The web root where Flora-On was deployed. Defaults to empty        |
+| offline                   | `true` to not depend on remote resources like fonts                |
 | defaultINaturalistProject | The name of iNaturalist's project from which to fetch observations |
 | threatsEnumeration        | One of `ThreatsPlants` or`ThreatsInvertebrates`                    |
-|conservationActionEnumeration | One of `ConservationActionPlants`                               |
-| offline                   | `true` to not depend on remote resources like fonts                |
+| conservationActionEnumeration | One of `ConservationActionPlants`                              |
+| redListSheetTemplate      | The template for the assessment sheets. One of `frag-redlistsheet-flora` or `frag-redlistsheet-invertebrates` |
