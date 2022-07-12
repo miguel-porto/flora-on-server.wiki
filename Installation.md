@@ -36,4 +36,4 @@ This file should be created directly in the Tomcat's webapps folder, e.g. in `/v
 | defaultINaturalistProject | The name of iNaturalist's project from which to fetch observations |
 | threatsEnumeration        | One of `ThreatsPlants` or`ThreatsInvertebrates`                    |
 | conservationActionEnumeration | One of `ConservationActionPlants`                              |
-| redListSheetTemplate      | The template for the assessment sheets. One of `frag-redlistsheet-flora` or `frag-redlistsheet-invertebrates` |
+| redListSheetTemplate      | The template for the assessment sheets. One of `flora` or `invertebrates` |
