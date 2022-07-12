@@ -22,6 +22,7 @@ imageFolder=/var/lib/tomcat9/webapps/floraon-images
 `grep /var/log/tomcat9/catalina.out -e "Flora-On admin password:"`
 
 # The `floraon.properties` file
+This file should be created directly in the Tomcat's webapps folder, e.g. in `/var/lib/tomcat9/webapps`
 
 | Propery                   | Description                                                        |
 |---------------------------|--------------------------------------------------------------------|
