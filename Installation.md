@@ -33,4 +33,5 @@ imageFolder=/var/lib/tomcat9/webapps/floraon-images
 | contextPath               | The web root where Flora-On was deployed. Defaults to empty        |
 | defaultINaturalistProject | The name of iNaturalist's project from which to fetch observations |
 | threatsEnumeration        | One of `ThreatsPlants` or`ThreatsInvertebrates`                    |
+|conservationActionEnumeration | One of `ConservationActionPlants`                               |
 | offline                   | `true` to not depend on remote resources like fonts                |
