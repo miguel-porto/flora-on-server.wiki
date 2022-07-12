@@ -21,6 +21,10 @@ imageFolder=/var/lib/tomcat9/webapps/floraon-images
 7. Look for the Flora-On admin password in the Tomcat log. E.g.:
 `grep /var/log/tomcat9/catalina.out -e "Flora-On admin password:"`
 
+8. Go to your-server-name:8080 and login with user `admin` and the password above
+
+9. Start by importing the base checklist, as [explained here](https://github.com/miguel-porto/flora-on-server/wiki/File-formats-for-uploading-data#base-taxonomy).
+
 # The `floraon.properties` file
 This file should be created directly in the Tomcat's webapps folder, e.g. in `/var/lib/tomcat9/webapps`
 
