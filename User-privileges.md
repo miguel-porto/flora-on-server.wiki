@@ -55,29 +55,32 @@ Each user has a list of privileges, defining which operations he can make. A use
 
 <tr><td>Edit sections 1-8</td>
 <td><ul>
-  <li>Fully edit red list assement sheet Sections 1-8</li>
+  <li>Fully edit red list assessment sheet Sections 1-8</li>
 </ul></td>
 </tr>
 
 <tr><td>Edit 1.4</td>
 <td><ul>
+  <li>Edit red list assessment sheet taxonomic identification and disambiguation field</li>
 </ul></td>
 </tr>
 
 <tr><td>Edit 7.3</td>
 <td><ul>
+  <li>Edit red list assessment sheet Ex-situ conservation field</li>
 </ul></td>
 </tr>
 <tr><td>Edit 4.2</td>
-<td><ul>
-</ul></td>
+<td>unused</td>
 </tr>
 <tr><td>Edit 6.2</td>
 <td><ul>
+  <li>Edit red list assessment sheet threats' multiple selection box</li>
 </ul></td>
 </tr>
 <tr><td>Edit 9.1 - 9.4</td>
 <td><ul>
+  <li>Make the red list assessment: set the threat category, the applicable criteria and justification</li>
 </ul></td>
 </tr>
 <tr><td>Edit 9.7, 9.9.2</td>
