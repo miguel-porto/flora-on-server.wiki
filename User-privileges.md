@@ -139,6 +139,8 @@ Each user has a list of privileges, defining which operations he can make. A use
 <tr><td>Edit full checklist</td>
 <td><ul>
   <li>Delete any graph node (taxon, territory, habitat) or link (relationship between two nodes, e.g. SYNONYM)</li>
+  <li>Create any node (taxon, territory, habitat)</li>
+  <li>Create any link (PART_OF, SYNONYM, HYBRID_OF, BELONGS_TO, TYPE_OF, SAME_AS)</li>
 </ul></td>
 </tr>
 <tr><td>Manage habitats</td>
