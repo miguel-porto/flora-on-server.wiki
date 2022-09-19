@@ -85,26 +85,32 @@ Each user has a list of privileges, defining which operations he can make. A use
 </tr>
 <tr><td>Edit 9.7, 9.9.2</td>
 <td><ul>
+  <li>Set the taxon assessment status and the assessor names</li>
 </ul></td>
 </tr>
 <tr><td>Review (9.8, 9.9.3)</td>
 <td><ul>
+  <li>Set the taxon review status and the reviewer names</li>
 </ul></td>
 </tr>
 <tr><td>Publish (9.9.4)</td>
 <td><ul>
+  <li>Set the taxon publication status (e.g. publish an assessment)</li>
 </ul></td>
 </tr>
 <tr><td>Validate (9.9.5, 10.2)</td>
 <td><ul>
+  <li>Write validation comments (i.e. after reviewing stage) and set validation status</li>
 </ul></td>
 </tr>
 <tr><td>Edit 9.5, 9.6, 9.6.1, 9.9.1</td>
 <td><ul>
+  <li>Set the taxon text status and the text authors' and collaborators' names</li>
 </ul></td>
 </tr>
 <tr><td>Edit 9.3, 9.4.5</td>
 <td><ul>
+  <li>Edit the assessment and up/downlisting justifications</li>
 </ul></td>
 </tr>
 <tr><td>Review (10.1)</td>
