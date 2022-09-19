@@ -30,5 +30,9 @@ Check the [user privileges page](https://github.com/miguel-porto/flora-on-server
 
 # Occurrence manager
 ![Occurrence Manager 1](https://flora-on.pt/rla/screenshots/occurrence-man1.jpg)
+
+## Views
 ![Occurrence Manager 2](https://flora-on.pt/rla/screenshots/occurrence-man2.jpg)
+
+## Filters
 ![Occurrence Manager 3](https://flora-on.pt/rla/screenshots/occurrence-man3.jpg)
