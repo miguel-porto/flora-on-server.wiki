@@ -120,10 +120,12 @@ Each user has a list of privileges, defining which operations he can make. A use
 </tr>
 <tr><td>View validation comments (10.2)</td>
 <td><ul>
+  <li>View validation comments and reply to validator</li>
 </ul></td>
 </tr>
 <tr><td>Reply to reviewer and/or validator (sect. 11)</td>
 <td><ul>
+  <li>Reply to reviewer and validator</li>
 </ul></td>
 </tr>
 <tr><td>Manage versions</td>
