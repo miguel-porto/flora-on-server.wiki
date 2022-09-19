@@ -134,6 +134,9 @@ Each user has a list of privileges, defining which operations he can make. A use
 </tr>
 <tr><td>Modify territories</td>
 <td><ul>
+  <li>Create and modify territories</li>
+  <li>Create or modify associations between taxa and territories</li>
+  <li>Set taxon distribution completeness</li>
 </ul></td>
 </tr>
 <tr><td>Edit full checklist</td>
