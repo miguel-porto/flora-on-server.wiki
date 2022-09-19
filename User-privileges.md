@@ -130,6 +130,9 @@ Each user has a list of privileges, defining which operations he can make. A use
 </tr>
 <tr><td>Modify taxon details</td>
 <td><ul>
+  <li>Modify basic information about a taxon (name, author, etc.)</li>
+  <li>Add synonyms</li>
+  <li>Create child taxa</li>
 </ul></td>
 </tr>
 <tr><td>Modify territories</td>
@@ -141,6 +144,7 @@ Each user has a list of privileges, defining which operations he can make. A use
 </tr>
 <tr><td>Edit full checklist</td>
 <td><ul>
+  <li>Use all the graph viewer editing features</li>
   <li>Delete any graph node (taxon, territory, habitat) or link (relationship between two nodes, e.g. SYNONYM)</li>
   <li>Create any node (taxon, territory, habitat)</li>
   <li>Create any link (PART_OF, SYNONYM, HYBRID_OF, BELONGS_TO, TYPE_OF, SAME_AS)</li>
