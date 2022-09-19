@@ -138,10 +138,12 @@ Each user has a list of privileges, defining which operations he can make. A use
 </tr>
 <tr><td>Edit full checklist</td>
 <td><ul>
+  <li>Delete any graph node (taxon, territory, habitat) or link (relationship between two nodes, e.g. SYNONYM)</li>
 </ul></td>
 </tr>
 <tr><td>Manage habitats</td>
 <td><ul>
+  <li>Create and modify habitats</li>
 </ul></td>
 </tr>
 <tr><td>Manage RedList users</td>
