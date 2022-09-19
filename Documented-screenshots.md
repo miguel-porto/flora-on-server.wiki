@@ -27,3 +27,8 @@ Check the [user privileges page](https://github.com/miguel-porto/flora-on-server
 ## Red list settings
 ![Settings 1](https://flora-on.pt/rla/screenshots/settings1.jpg)
 ![Settings 2](https://flora-on.pt/rla/screenshots/settings2.jpg)
+
+# Occurrence manager
+![Occurrence Manager 1](https://flora-on.pt/rla/screenshots/occurrence-man1.jpg)
+![Occurrence Manager 2](https://flora-on.pt/rla/screenshots/occurrence-man2.jpg)
+![Occurrence Manager 3](https://flora-on.pt/rla/screenshots/occurrence-man3.jpg)
